@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/adrg/xdg v0.5.3
-	github.com/cloudquery/cloudquery-api-go v1.14.13
+	github.com/cloudquery/cloudquery-api-go v1.14.14
 	github.com/hashicorp/go-retryablehttp v0.7.8
 	github.com/oapi-codegen/runtime v1.9.1
 	github.com/stretchr/testify v1.12.1
