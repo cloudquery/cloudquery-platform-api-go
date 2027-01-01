@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.0.4](https://github.com/cloudquery/cloudquery-platform-api-go/compare/v2.0.3...v2.0.4) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps:** Update module github.com/cloudquery/cloudquery-api-go to v1.14.14 ([#99](https://github.com/cloudquery/cloudquery-platform-api-go/issues/99)) ([4eccb01](https://github.com/cloudquery/cloudquery-platform-api-go/commit/4eccb013c3999aeceb23a21e182a5f348d3bb642))
+* **deps:** Update module github.com/oapi-codegen/runtime to v1.10.0 ([#104](https://github.com/cloudquery/cloudquery-platform-api-go/issues/104)) ([046ab26](https://github.com/cloudquery/cloudquery-platform-api-go/commit/046ab262433d7fc55714da20265f904821408022))
+
 ## [2.0.3](https://github.com/cloudquery/cloudquery-platform-api-go/compare/v2.0.2...v2.0.3) (2026-12-02)
 
 
